@@ -22,32 +22,63 @@ article a{display:block;height:100%}article img{aspect-ratio:1.7;object-fit:cove
 .copy{padding:19px}h3{margin:6px 0;font-size:21px;letter-spacing:-.03em}h3 span{float:right;color:var(--a)}
 .game{padding:clamp(16px,3vw,32px);margin-top:18px}.game img{max-width:840px;margin:15px auto}
 #route{color:#ffe4a5;margin:18px 0 0;font:700 17px/1.6 monospace}#moves{margin-top:12px;gap:8px}
-#telemetry img{max-width:940px;margin:20px auto}footer{border-top:1px solid var(--line)}
+footer{border-top:1px solid var(--line)}
 :focus-visible{outline:3px solid #ffba86;outline-offset:3px}
 @media(max-width:920px){.cards{grid-template-columns:repeat(2,1fr)}.intro{grid-template-columns:1fr;gap:16px}}
 @media(max-width:600px){.cards{grid-template-columns:1fr}header{padding:15px 0;gap:10px}nav{font-size:14px;gap:14px}button,.chip{padding:9px 12px;font-size:13px}.hero img{border-radius:10px}.intro,section{padding:26px 0}.actions{gap:9px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
-<header><a href="#top"><strong><i>✦</i> ORBITAL ARCADE</strong></a><nav><a href="#projects">Projects</a><a href="#mission">Play</a><a href="#radio">Music</a><a href="#telemetry">Activity</a><a href="https://github.com/tahamrahim0-gif">GitHub ↗</a></nav></header>
-<main id="top">
-<picture class="hero"><source media="(prefers-reduced-motion: reduce)" srcset="assets/night.svg"><img alt="Taham Rahim — C++ games, web apps and automation" src="assets/night-flight.svg" width="1200" height="340" style="height:auto"></picture>
-<div class="intro"><h1>What if the shortest path was your getaway route?</h1><div><p>I’m Taham. I turn algorithms into playable missions and build apps for everyday life in Pakistan.</p><div class="actions"><a class="chip primary" href="#mission">▶ Play a mission</a><a class="chip" href="#projects">Browse projects ↓</a></div></div></div>
-<section id="projects"><div class="row"><h2>Project library</h2><small id="count" aria-live="polite"></small></div>
-<div id="filters" aria-label="Filter projects"></div><div class="cards" id="cards"></div>
-<noscript><a href="https://github.com/tahamrahim0-gif?tab=repositories">Browse all projects on GitHub ↗</a></noscript></section>
-<section id="mission"><small>VAULT HEIST &nbsp; / &nbsp; BONUS MISSION</small><h2>Five minutes to escape</h2><div class="game"><p>Start at the vault. Each road takes the number of minutes shown. Reach the exit before the clock runs out. You can travel in either direction.</p>
+<link rel="stylesheet" href="orbit.css">
+<header id="top">
+ <a href="#top" class="brand"><svg width="42" height="42" viewBox="0 0 50 50" aria-hidden="true"><g transform="rotate(-32 25 25)" fill="none" stroke="currentColor" stroke-width="3"><circle cx="25" cy="25" r="15"/><ellipse cx="25" cy="25" rx="26" ry="7"/></g><path fill="currentColor" d="M40 0l2 6 6 2-6 2-2 6-2-6-6-2 6-2Z"/></svg>Orbital Arcade</a>
+ <nav><a href="#projects">Projects</a><a href="#mission">Play</a><a href="#launch">Launch</a><a href="#radio">Music</a></nav>
+ <a class="github chip" href="https://github.com/tahamrahim0-gif">GitHub →</a>
+</header>
+<main>
+<div id="flight">
+ <canvas id="sky" aria-hidden="true"></canvas>
+ <div id="bio">
+  <small><i></i> DEVELOPER &amp; GAME MAKER</small>
+  <h1>Taham <br>Rahim<span>.</span></h1>
+  <p>I turn algorithms into playable missions and build web apps for everyday life in Pakistan.</p>
+  <div class="actions"><a href="#projects" id="allProjects" class="chip primary">Explore projects <b>↓</b></a><a class="chip" href="#mission">▷ &nbsp;Play a mission</a></div>
+ </div>
+ <div id="system" role="group" aria-label="Interactive planets. Choose a planet to focus it. Open the central planet to see its projects.">
+  <div id="worlds"></div>
+  <div id="controls"><button id="prev" aria-label="Previous planet">←</button><div><small id="readout" aria-live="polite"></small><span>Drag to rotate · Select a planet</span></div><button id="next" aria-label="Next planet">→</button></div>
+ </div>
+ <button id="sound" aria-pressed="false">Sound off</button><button id="motion" aria-label="Pause space animation" title="Pause space animation">Ⅱ</button>
+</div>
+<section id="projects"><div class="row"><div><small>01 &nbsp; / &nbsp; EXPLORER</small><h2>Project library</h2></div><small id="count" aria-live="polite"></small></div>
+<div class="tools"><div id="filters" aria-label="Filter projects"></div>
+<div class="find"><input type="search" id="search" aria-label="Search projects or technologies" placeholder="Search projects   /"><button id="surprise">✦ Surprise me</button></div></div>
+<div class="cards" id="cards"></div>
+<div hidden id="empty">No matches in this selection. <button id="resetSearch">Show all projects</button></div>
+<dialog id="preview" aria-labelledby="title"><div class="inside">
+<div class="row"><small id="stack"></small><button id="close" aria-label="Close project">×</button></div>
+<h2 id="title"></h2><div class="screen"><img id="shot" alt=""></div>
+<div class="gallery"><button id="back" aria-label="Previous screenshot">←</button><small id="pager" aria-live="polite"></small><button id="forward" aria-label="Next screenshot">→</button></div>
+<p id="detail"></p><div class="actions"><a id="source" class="chip primary">View on GitHub →</a><a class="chip" id="try" href="#mission">Play bonus mission</a></div></div></dialog>
+<noscript><a href="https://github.com/tahamrahim0-gif?tab=repositories">Browse all projects on GitHub →</a></noscript></section>
+<section id="mission"><small>02 &nbsp; / &nbsp; VAULT HEIST</small><h2>Five minutes to escape</h2><div class="game"><p>Start at the vault. Each road takes the number of minutes shown. Reach the exit before the clock runs out. You can travel in either direction.</p>
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/escape-still.svg"><img src="assets/escape.svg" alt="Vault to A costs 4, Vault to B 2, A to B 1, A to Exit 2, B to Exit 6."></picture>
 <div id="route" role="status"></div><div id="moves" class="actions"></div></div></section>
-<section id="telemetry"><h2>Mission control</h2><p>Public contributions over the past year. The calendar refreshes twice a day.</p>
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/activity-still.svg"><img src="assets/activity.svg" alt="GitHub repository and star counts, commits, contributions, streaks and activity calendar"></picture></section>
-<section id="skills"><h2>Skills in orbit</h2><picture>
+<section id="launch"><small>03 &nbsp; / &nbsp; ASCII FLIGHT DECK</small>
+<div class="row"><h2>Launch sequence</h2><button id="liftoff" class="chip primary">Launch rocket ↑</button></div>
+<div class="console">
+<div class="consolebar"><span><i></i> TR–01 &nbsp; / &nbsp; ORBITAL ARCADE</span><span id="status" role="status">READY</span></div>
+<pre id="ascii" aria-hidden="true"></pre>
+<div class="consolebar"><span id="stage">ON THE PAD</span><span id="altitude">000 KM</span></div>
+</div>
+</section>
+<section id="skills"><small>04 &nbsp; / &nbsp; TOOLKIT</small><h2>Skills in orbit</h2><picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/skills-still.svg">
   <img width="100%" alt="C++, SFML, Python, Django, JavaScript, Node.js, Figma, n8n, FastAPI and PostgreSQL" src="./assets/skills.svg">
 </picture></section>
-<section id="radio"><div class="row"><h2>Orbital radio</h2><a class="chip" href="https://open.spotify.com/playlist/0HzUoaXUOstEyMg3uyMFxD">Open in Spotify ↗</a></div>
+<section id="radio"><small>05 &nbsp; / &nbsp; SOUNDTRACK</small><div class="row"><h2>Orbital radio</h2><a class="chip" href="https://open.spotify.com/playlist/0HzUoaXUOstEyMg3uyMFxD">Open in Spotify →</a></div>
 <iframe title="Taham’s Spotify playlist" style="margin-top:18px;border:0;border-radius:14px;width:100%" src="https://open.spotify.com/embed/playlist/0HzUoaXUOstEyMg3uyMFxD?theme=0" height="352" loading="lazy" allow="encrypted-media; fullscreen; picture-in-picture"></iframe></section>
 </main>
-<footer id="contact"><span>Taham Rahim · Orbital Arcade</span><nav><a href="https://github.com/tahamrahim0-gif/tahamrahim0-gif/issues/new">Send a public note ↗</a><a href="#top">Back to orbit ↑</a></nav></footer>
+<footer id="contact"><span>Taham Rahim · Orbital Arcade</span><nav><a href="https://github.com/tahamrahim0-gif/tahamrahim0-gif/issues/new">Send a public note →</a><a href="#top">Back to orbit ↑</a></nav></footer>
 <script>
 const projects=[
 ['Games','Vault-Heist-Escape-Network','Vault Heist · Escape Network','C++ · SFML','Plan a getaway in ten missions built around graphs and network flow.','03_decision.jpg','heist'],
@@ -65,26 +96,108 @@ const projects=[
 ['Games','Salvo-Fleet','Salvo Fleet','C++ · Terminal','Lose a ship and you lose a shot on every future turn.','battle.png']
 ];
 const el=id=>document.getElementById(id),gh='https://github.com/tahamrahim0-gif/';
+const galleries=[
+ ['03_briefing.jpg','10_decision.jpg','99_map_end.jpg'],
+ ['browse.jpg','detail.jpg'],['paths.png','fire.png'],['buyer-home.png','seller-thread.png','deal-dispute.png'],
+ ['level11.jpg','level16.jpg'],['answer.jpg'],['checks.png'],['flap.jpg','grid.jpg','strike.jpg'],
+ ['screens/trending.png','screens/categories.png','screens/chat.png'],['sleep.png','stretch.png'],['boss.jpg','finale.jpg'],['mobile.png'],['fleet.png','menu.png']
+];
+const details=[
+ 'A district is a vertex. A street is an edge. Each move updates the queue, distance table or residual network so you can see the algorithm at work.',
+ 'Filter the catalogue by year, platform or genre, then open a title to compare ratings, cast and credits. Watchlists can be exported as JSON.',
+ 'Built for NESCON 26. As you walk through town, the map reveals new paths toward the Stone Golem.',
+ 'This team project uses a simulated wallet to hold demo funds until the buyer confirms a handover or resolves a dispute.',
+ 'ARIA offers hints as you repair AVL imbalances, follow tree traversals and rebuild heaps.',
+ 'Try a sample question without a key, or connect Gemini for a streamed response.',
+ 'Each conversation has a separate memory for its chat, topic and sender. The gallery shows the local demo and test results.',
+ 'Fly through a skyline in Super Flap, play a round of Grid Lock or share a keyboard in Hyper Strike.',
+ 'A Figma concept for anime discovery with a ranked trending view, genre browser and chat.',
+ 'The cat remembers where you put it. After 15 seconds of inactivity it falls asleep, then wakes when you move or type.',
+ 'Play solo or share a keyboard. Frozen enemies become snowballs that you can push across the level.',
+ 'An 8 AM Islamabad email combines a weather report, clothing suggestion, Hacker News headline and quote.',
+ 'Battle a friend on one keyboard or play against the computer. Each side starts with six shots per turn.'
+];
+const urlFor=(repo,file)=>'https://raw.githubusercontent.com/tahamrahim0-gif/'+repo+'/main/'+(file.includes('/')?'':'docs/screenshots/')+file;
+let audio,sound=false;
+function tone(freq){
+ if(!sound||!window.AudioContext)return;
+ audio??=new AudioContext();
+ if(audio.state==='suspended')audio.resume();
+ const o=audio.createOscillator(),g=audio.createGain(),t=audio.currentTime;
+ o.frequency.value=freq;o.frequency.exponentialRampToValueAtTime(freq*1.5,t+.14);
+ g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.055,t+.015);g.gain.exponentialRampToValueAtTime(.0001,t+.34);
+ o.connect(g).connect(audio.destination);o.start();o.stop(t+.36)
+}
+el('sound').onclick=()=>{
+ sound=!sound;el('sound').setAttribute('aria-pressed',sound);
+ el('sound').textContent=sound?'Sound on':'Sound off';tone(540)
+};
+let filter='All',selected=0,slide=0;
+function choose(category){el('search').value='';select(category)}
 function select(category){
- const list=projects.filter(p=>category==='All'||p[0]===category);
+ filter=category;
+ const q=el('search').value.trim().toLowerCase();
+ const list=projects.filter(p=>(category==='All'||p[0]===category)&&p.slice(0,5).join(' ').toLowerCase().includes(q));
  el('count').textContent=list.length+' / '+projects.length+' PROJECTS';
  for(const b of el('filters').children)b.setAttribute('aria-pressed',b.textContent===category);
- el('cards').innerHTML=list.map(([type,repo,title,stack,desc,file,gif])=>{
- const src='https://raw.githubusercontent.com/tahamrahim0-gif/'+repo+'/main/'+(file.includes('/')?'':'docs/screenshots/')+file;
- return '<article><a href="'+gh+repo+'"><picture>'+(gif?'<source media="(prefers-reduced-motion:no-preference)" srcset="assets/'+gif+'.gif">':'')+'<img loading="lazy" src="'+src+'" alt=""></picture><div class="copy"><small>'+stack+'</small><h3>'+title+'<span>↗</span></h3><p>'+desc+'</p></div></a></article>'
+ el('cards').innerHTML=list.map(p=>{
+ const [type,repo,title,stack,desc,file,gif]=p;
+ return '<article><a href="'+gh+repo+'" data-open="'+projects.indexOf(p)+'" aria-label="Preview '+title+'"><picture>'+(gif?'<source media="(prefers-reduced-motion:no-preference)" srcset="assets/'+gif+'.gif">':'')+'<img loading="lazy" src="'+urlFor(repo,file)+'" alt=""></picture><div class="copy"><small>'+stack+'</small><h3>'+title+'<span>→</span></h3><p>'+desc+'</p></div></a></article>'
  }).join('');
+ el('empty').hidden=!!list.length
 }
+el('resetSearch').onclick=()=>choose('All');
+el('search').oninput=()=>select(filter);
+el('cards').onclick=e=>{
+ const a=e.target.closest('[data-open]');
+ if(!a||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
+ e.preventDefault();preview(Number(a.dataset.open))
+};
+function showSlide(n){
+ const [,,title,,,file]=projects[selected],photos=[file,...galleries[selected]];
+ slide=(n+photos.length)%photos.length;
+ el('shot').alt=title+' · '+photos[slide].split('/').pop().split('.')[0].replaceAll('_',' ');
+ el('shot').src=urlFor(projects[selected][1],photos[slide]);
+ el('pager').textContent=(slide+1)+' / '+photos.length;
+}
+function preview(id){
+ selected=id;const [category,repo,title,stack]=projects[id];
+ el('title').textContent=title;el('stack').textContent=category+'  /  '+stack;
+ el('detail').textContent=details[id];el('source').href=gh+repo;
+ el('try').hidden=id!==0;showSlide(0);tone(450);
+ if(!el('preview').open)el('preview').showModal();
+ el('preview').scrollTop=0
+}
+el('surprise').onclick=()=>preview((selected+1+Math.floor(Math.random()*(projects.length-1)))%projects.length);
+el('close').onclick=()=>el('preview').close();
+el('try').onclick=()=>el('preview').close();
+el('back').onclick=()=>showSlide(slide-1);
+el('forward').onclick=()=>showSlide(slide+1);
+el('preview').onclick=e=>{if(e.target===el('preview'))el('preview').close()};
+document.addEventListener('keydown',e=>{
+ if(el('preview').open){
+  if(e.key==='ArrowLeft')showSlide(slide-1);
+  if(e.key==='ArrowRight')showSlide(slide+1)
+ }else if(e.key==='/'&&!e.ctrlKey&&!e.metaKey&&e.target!==el('search')){
+  e.preventDefault();el('search').focus()
+ }
+});
+el('allProjects').onclick=()=>choose('All');
 function button(id,s,fn){let b=document.createElement('button');b.textContent=s;b.onclick=fn;el(id).append(b)}
-for(const t of ['All','Games','Web','Automation','Design'])button('filters',t,()=>select(t));select('All');
+for(const t of ['All','Games','Web','Automation','Design'])button('filters',t,()=>choose(t));select('All');
 const roads={Vault:{A:4,B:2},A:{Vault:4,B:1,Exit:2},B:{Vault:2,A:1,Exit:6}};
 function play(path=['Vault'],cost=0){
+ if(path.length>1)tone(cost>5?110:320+cost*65);
  let at=path.at(-1),over=cost>5||at==='Exit'||cost===5;
  el('route').textContent=path.join(' → ')+'  ·  '+cost+'/5 min'+(over?(at==='Exit'&&cost<=5?'  ✦ Escaped! Secret code: ARIA':'  ·  Alarm triggered. Try again.'):'');
  el('moves').replaceChildren();
  if(!over)for(const [to,m] of Object.entries(roads[at]))button('moves',to+' +'+m+' min',()=>play([...path,to],cost+m));
  if(path.length>1)button('moves','Reset',()=>play());
+ if(at==='Exit'&&cost<=5)button('moves','Launch escape rocket ↑',()=>{location.hash='launch';startLaunch()});
 }
 play();
-let code='';document.addEventListener('keydown',e=>{if(e.key.length===1&&!e.ctrlKey&&!e.metaKey)code=(code+e.key.toUpperCase()).slice(-4);if(code==='ARIA'){code='';select('Games');location.hash='projects';el('count').textContent='✦ ARIA UNLOCKED · THE LIVING VAULT';el('cards').prepend(el('cards').children[2])}});
+let code='';document.addEventListener('keydown',e=>{if(e.target===el('search')||el('preview').open)return;if(e.key.length===1&&!e.ctrlKey&&!e.metaKey)code=(code+e.key.toUpperCase()).slice(-4);if(code==='ARIA'){code='';choose('Games');location.hash='projects';el('count').textContent='✦ ARIA UNLOCKED · THE LIVING VAULT';el('cards').prepend(el('cards').children[2])}});
 </script>
+<script src="launch.js"></script>
+<script src="orbit.js"></script>
 </html>
