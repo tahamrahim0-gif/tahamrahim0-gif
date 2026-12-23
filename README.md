@@ -1,6 +1,8 @@
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="./assets/dawn.svg">
-  <img width="100%" alt="Taham Rahim — C++ games, web apps and automation" src="./assets/night.svg">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="./assets/dawn.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/night.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/dawn-flight.svg">
+  <img width="100%" alt="Taham Rahim — C++ games, web apps and automation" src="./assets/night-flight.svg">
 </picture>
 
 **What if the shortest path problem was a getaway mission?** That’s the idea behind my game [Vault Heist](https://github.com/tahamrahim0-gif/Vault-Heist-Escape-Network). I like turning algorithms into decisions you can play through. I also build tools for life in Pakistan, from finding a movie in your city to trading textbooks on campus.
@@ -37,6 +39,24 @@
 </td>
 </tr>
 </table>
+
+## Mini mission · Escape in five minutes
+
+The vault alarm just went off. Each line takes the number of minutes shown, and you can travel either way. **Which route gets you to the exit in five minutes?**
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/escape-still.svg">
+  <img src="./assets/escape.svg" width="100%" alt="Two-way routes in minutes. Vault to A takes 4, Vault to B takes 2, A to B takes 1, A to Exit takes 2, and B to Exit takes 6.">
+</picture>
+
+<details>
+<summary>Reveal the escape route</summary>
+
+**Vault → B → A → Exit** takes **2 + 1 + 2 = 5 minutes**. Going straight through A takes six. The shortcut between B and A saves that last minute.
+
+[Explore the full ten-mission game](https://github.com/tahamrahim0-gif/Vault-Heist-Escape-Network)
+
+</details>
 
 ## Side quests
 
