@@ -1,4 +1,4 @@
-<a href="https://tahamrahim0-gif.github.io/tahamrahim0-gif/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/eclipse-still.svg"><img width="100%" alt="Taham Rahim · Orbital Arcade · Game development, web and automation" src="./assets/eclipse.svg"></picture></a>
+<a href="https://tahamrahim0-gif.github.io/tahamrahim0-gif/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/horizon-still.svg"><img width="100%" alt="Taham Rahim · Orbital Arcade · Game development, web and automation" src="./assets/horizon.svg"></picture></a>
 
 <p align="center"><b><a href="https://tahamrahim0-gif.github.io/tahamrahim0-gif/">Portfolio</a>　 /　 <a href="https://tahamrahim0-gif.github.io/tahamrahim0-gif/#mission">Play a mission</a>　 /　 <a href="https://github.com/tahamrahim0-gif?tab=repositories">Repositories</a>　 /　 <a href="https://github.com/tahamrahim0-gif/tahamrahim0-gif/issues/new">Contact</a></b></p>
 
@@ -12,9 +12,9 @@ I build C++ games that turn algorithms into decisions you can play through. I al
 
 </td></tr></table>
 
-**Pick a question to explore with Leo**
+**Pick a planet to tour three projects with Leo**
 
-[How do the two Vault Heist games differ?](https://tahamrahim0-gif.github.io/tahamrahim0-gif/?ask=vault#launch)　·　[How does CampusTrade handle payments?](https://tahamrahim0-gif.github.io/tahamrahim0-gif/?ask=campus#launch)　·　[Which tools do I use?](https://tahamrahim0-gif.github.io/tahamrahim0-gif/?ask=tools#launch)
+<p align="center"><a href="https://tahamrahim0-gif.github.io/tahamrahim0-gif/?tour=games#projects"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/tour-games-still.svg"><img width="32%" src="./assets/tour-games.svg" alt="Explore games and algorithms"></picture></a> <a href="https://tahamrahim0-gif.github.io/tahamrahim0-gif/?tour=apps#projects"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/tour-apps-still.svg"><img width="32%" src="./assets/tour-apps.svg" alt="Explore web apps for daily life"></picture></a> <a href="https://tahamrahim0-gif.github.io/tahamrahim0-gif/?tour=ai#projects"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/tour-ai-still.svg"><img width="32%" src="./assets/tour-ai.svg" alt="Explore AI and automation"></picture></a></p>
 
 ## 01　The getaway
 
@@ -98,12 +98,6 @@ The vault alarm just went off. Each road works in both directions. The numbers s
 </tr>
 </table>
 
-### Take a tour with Leo
-
-[Play through algorithms](https://tahamrahim0-gif.github.io/tahamrahim0-gif/?tour=games#projects)　·　[Apps for daily life](https://tahamrahim0-gif.github.io/tahamrahim0-gif/?tour=apps#projects)　·　[AI and automation](https://tahamrahim0-gif.github.io/tahamrahim0-gif/?tour=ai#projects)
-
-Open a project to save it on your device or share its gallery.
-
 ### All 13 projects
 
 | Repository | Built with | Explore |
@@ -146,8 +140,14 @@ Type **ARIA** on the [portfolio](https://tahamrahim0-gif.github.io/tahamrahim0-g
 
 ## 04　Ask Leo
 
-<table><tr><td width="32%"><a href="https://tahamrahim0-gif.github.io/tahamrahim0-gif/#launch"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/leo-cat-still.svg"><img width="100%" src="./assets/leo-cat.svg" alt="Leo, the animated ASCII cat"></picture></a></td><td><strong>Which game teaches you how to find the shortest path?</strong><p>Ask Leo for a hint, hear the answer aloud or compare my projects. Switch on local AI for follow-up questions in your browser.</p><a href="https://tahamrahim0-gif.github.io/tahamrahim0-gif/#launch"><b>Chat with Leo →</b></a></td></tr></table>
+<a href="https://tahamrahim0-gif.github.io/tahamrahim0-gif/#launch"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/leo-dialog-still.svg"><img width="100%" src="./assets/leo-dialog.svg" alt="Ask Leo for a Vault Heist hint, a two-player game or a movie night recommendation"></picture></a>
 
-<p align="center"><b><a href="https://tahamrahim0-gif.github.io/tahamrahim0-gif/#launch">Ask Leo</a>　 /　 <a href="https://tahamrahim0-gif.github.io/tahamrahim0-gif/#radio">Orbital Radio</a>　 /　 <a href="https://open.spotify.com/playlist/0HzUoaXUOstEyMg3uyMFxD">Spotify</a></b></p>
+**Pick a question to explore with Leo**
+
+[How do the two Vault Heist games differ?](https://tahamrahim0-gif.github.io/tahamrahim0-gif/?ask=vault#launch)　·　[How does CampusTrade handle payments?](https://tahamrahim0-gif.github.io/tahamrahim0-gif/?ask=campus#launch)　·　[Which tools do I use?](https://tahamrahim0-gif.github.io/tahamrahim0-gif/?ask=tools#launch)
+
+[Chat with Leo](https://tahamrahim0-gif.github.io/tahamrahim0-gif/#launch) · [Open the portfolio radio](https://tahamrahim0-gif.github.io/tahamrahim0-gif/#radio)
+
+<a href="https://open.spotify.com/playlist/0HzUoaXUOstEyMg3uyMFxD"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/radio-wave-still.svg"><img width="100%" src="./assets/radio-wave.svg" alt="Orbital Radio · Open Taham’s playlist on Spotify"></picture></a>
 
 Have an idea for a game or a question about the code? [Leave a public note](https://github.com/tahamrahim0-gif/tahamrahim0-gif/issues/new) or open an issue in the project’s repository.
