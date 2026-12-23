@@ -8,7 +8,7 @@
 <link rel="stylesheet" href="orbit.css">
 <header id="top">
  <a href="#top" class="brand"><svg width="42" height="42" viewBox="0 0 50 50" aria-hidden="true"><g transform="rotate(-32 25 25)" fill="none" stroke="currentColor" stroke-width="3"><circle cx="25" cy="25" r="15"/><ellipse cx="25" cy="25" rx="26" ry="7"/></g><path fill="currentColor" d="M40 0l2 6 6 2-6 2-2 6-2-6-6-2 6-2Z"/></svg>Orbital Arcade</a>
- <nav><a href="#projects">Projects</a><a href="#mission">Play</a><a href="#launch">Launch</a><a href="#skills">Tools</a><a href="#radio">Music</a></nav>
+ <nav><a href="#projects">Projects</a><a href="#mission">Play</a><a href="#launch">Ask Leo</a><a href="#skills">Tools</a><a href="#radio">Music</a></nav>
  <a class="github chip" href="https://github.com/tahamrahim0-gif">GitHub →</a>
 </header>
 <main>
@@ -51,13 +51,20 @@
 <section id="mission"><small>02 &nbsp; / &nbsp; VAULT HEIST</small><h2>Five minutes to escape</h2><div class="game"><p>Start at the vault. Each road takes the number of minutes shown. Reach the exit before the clock runs out. You can travel in either direction.</p>
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/escape-still.svg"><img src="assets/escape.svg" alt="Vault to A costs 4, Vault to B 2, A to B 1, A to Exit 2, B to Exit 6."></picture>
 <div id="route" role="status"></div><div id="moves" class="actions"></div></div></section>
-<section id="launch"><small>03 &nbsp; / &nbsp; ASCII FLIGHT DECK</small>
-<div class="row"><h2>Launch sequence</h2><button id="liftoff" class="chip primary">Launch rocket ↑</button></div>
+<section id="launch"><small>03 &nbsp; / &nbsp; ASCII GUIDE</small>
+<h2>Ask Leo</h2>
 <div class="console">
-<div class="consolebar"><span><i></i> TR–01 &nbsp; / &nbsp; ORBITAL ARCADE</span><span id="status" role="status">READY</span></div>
-<pre id="ascii" aria-hidden="true"></pre>
-<div class="consolebar"><span id="stage">ON THE PAD</span><span id="altitude">000 KM</span></div>
-</div>
+<div class="consolebar"><span><i></i> LEO &nbsp; / &nbsp; ORBITAL ARCADE</span><span id="status">ONLINE</span></div>
+<div class="booth">
+<div class="portrait"><img id="leo" alt="Leo, a boy in headphones and a hoodie drawn in ASCII" src="assets/leo.svg"></div>
+<div class="chat">
+<div id="asked"></div>
+<p id="answer" role="status">Hey, I’m Leo! Ask me about Taham’s games, web apps or tools. I can even give you a hint for the vault puzzle.</p>
+<div id="links" class="actions"></div>
+<div id="prompts" class="actions"></div>
+<form id="ask"><input id="question" aria-label="Ask Leo about this portfolio" placeholder="Ask about a project…" maxlength="220" required autocomplete="off"><button class="primary">Ask ↑</button></form>
+<p class="local">Answers come from this portfolio. Your questions stay on this device.</p>
+</div></div></div>
 </section>
 <section id="skills"><small>04 &nbsp; / &nbsp; TOOLKIT</small><h2>Tools behind the projects</h2>
 <div class="kit"><div><p>Pick a tool to explore what I built with it.</p><div id="languages" class="actions"></div></div>
@@ -70,26 +77,26 @@
 <footer id="contact"><span>Taham Rahim · Orbital Arcade</span><nav><a href="https://github.com/tahamrahim0-gif/tahamrahim0-gif/issues/new">Send a public note →</a><a href="#top">Back to orbit ↑</a></nav></footer>
 <script>
 const projects=[
-['Games','Vault-Heist-Escape-Network','Vault Heist · Escape Network','C++ · SFML','Plan a getaway in ten missions built around graphs and network flow.','03_decision.jpg','heist'],
+['Games','Vault-Heist-Escape-Network','Vault Heist · Escape Network','C++ · SFML','Plan a getaway in ten missions built around graphs and network flow.','assets/escape-menu.jpg'],
 ['Web','Matinee-Pakistan','Matinee Pakistan','Node.js · SQLite','Find a screening in your city, compare ratings and build a watchlist.','home.jpg'],
 ['Games','NESCON-26-The-Warriors-Path','The Warrior’s Path','C++ · raylib · NESCON 26','Explore a village and master four swords on the way to the Stone Golem.','village.png','warrior'],
-['Web','CampusTrade-FAST-Marketplace','CampusTrade','Django · PostgreSQL','Trade on campus with verified accounts, messaging and a simulated wallet.','browse.png'],
-['Games','Vault-Heist-ARIA','Vault Heist · The Living Vault','C++ · SFML','Solve tree and heap puzzles with ARIA across 20 missions.','gx_map.jpg'],
+['Web','CampusTrade-FAST-Marketplace','CampusTrade','Django · PostgreSQL','Trade on campus with verified accounts, messaging and a simulated wallet.','assets/campus-home.png'],
+['Games','Vault-Heist-ARIA','Vault Heist · The Living Vault','C++ · SFML','Solve tree and heap puzzles with ARIA across 20 missions.','assets/aria-tree.jpg'],
 ['Web','Orbit-Ask','Orbit Ask','FastAPI · Gemini','Ask a question under a ringed planet and watch the answer stream in.','home.jpg'],
 ['Automation','Relay-AI-n8n','Relay AI','n8n · Telegram','Keep each sender’s conversation separate in a Telegram assistant.','preview.png'],
 ['Games','Nexus-Arcade','Nexus Arcade','C++ · SFML','Choose between three games in one launcher, including local multiplayer.','launcher.jpg'],
 ['Design','Otaku-X-Design','Otaku X','Figma','Browse an anime interface concept from home screen to genre search.','screens/home.png'],
 ['Web','Tab-Cat','Tab Cat','Chrome extension','Drag a tiny cat into a corner of your browser and wait for it to nap.','awake.png'],
-['Games','Frostbound-SFML','Frostbound','C++ · SFML','Freeze enemies and roll snowballs through ten platforming stages.','ice.jpg'],
+['Games','Frostbound-SFML','Frostbound','C++ · SFML','Freeze enemies and roll snowballs through ten platforming stages.','assets/frost-intro.jpg'],
 ['Automation','Daybreak-Brief','Daybreak Brief','n8n · Gemini','Start the morning with Islamabad weather, a headline and a clothing tip.','desktop.png'],
 ['Games','Salvo-Fleet','Salvo Fleet','C++ · Terminal','Lose a ship and you lose a shot on every future turn.','battle.png']
 ];
 const el=id=>document.getElementById(id),gh='https://github.com/tahamrahim0-gif/';
 const galleries=[
- ['03_briefing.jpg','10_decision.jpg','99_map_end.jpg'],
- ['browse.jpg','detail.jpg'],['paths.png','fire.png'],['buyer-home.png','seller-thread.png','deal-dispute.png'],
- ['level11.jpg','level16.jpg'],['answer.jpg'],['checks.png'],['flap.jpg','grid.jpg','strike.jpg'],
- ['screens/trending.png','screens/categories.png','screens/chat.png'],['sleep.png','stretch.png'],['boss.jpg','finale.jpg'],['mobile.png'],['fleet.png','menu.png']
+ ['03_briefing.jpg','03_decision.jpg','10_decision.jpg','10_result.jpg','99_map_end.jpg'],
+ ['browse.jpg','detail.jpg'],['paths.png','fire.png'],['browse.png','seller-thread.png','deal-dispute.png','phone-browse.png'],
+ ['gx_map.jpg','level11.jpg','heapbuilt.jpg'],['answer.jpg'],['checks.png'],['flap.jpg','grid.jpg','strike.jpg'],
+ ['screens/trending.png','screens/categories.png','screens/chat.png'],['sleep.png','stretch.png'],['assets/frost-boss.jpg','boss.jpg','ice.jpg','menu.jpg'],['mobile.png'],['fleet.png','menu.png']
 ];
 const details=[
  'A district is a vertex. A street is an edge. Each move updates the queue, distance table or residual network so you can see the algorithm at work.',
@@ -106,7 +113,7 @@ const details=[
  'An 8 AM Islamabad email combines a weather report, clothing suggestion, Hacker News headline and quote.',
  'Battle a friend on one keyboard or play against the computer. Each side starts with six shots per turn.'
 ];
-const urlFor=(repo,file)=>'https://raw.githubusercontent.com/tahamrahim0-gif/'+repo+'/main/'+(file.includes('/')?'':'docs/screenshots/')+file;
+const urlFor=(repo,file)=>file.startsWith('assets/')?file:'https://raw.githubusercontent.com/tahamrahim0-gif/'+repo+'/main/'+(file.includes('/')?'':'docs/screenshots/')+file;
 let audio,sound=false;
 function tone(freq){
  if(!sound||!window.AudioContext)return;
@@ -130,8 +137,12 @@ function select(category){
  el('count').textContent=list.length+' / '+projects.length+' PROJECTS';
  for(const b of el('filters').children)b.setAttribute('aria-pressed',b.textContent===category);
  el('cards').innerHTML=list.map(p=>{
+
  const [type,repo,title,stack,desc,file,gif]=p;
- return '<article><a href="'+gh+repo+'" data-open="'+projects.indexOf(p)+'" aria-label="Preview '+title+'"><picture>'+(gif?'<source media="(prefers-reduced-motion:no-preference)" srcset="assets/'+gif+'.gif">':'')+'<img loading="lazy" src="'+urlFor(repo,file)+'" alt=""></picture><div class="copy"><small>'+stack+'</small><h3>'+title+'<span>→</span></h3><p>'+desc+'</p></div></a></article>'
+ const cover=repo==='Frostbound-SFML'
+  ? '<div class="duo"><img loading="lazy" src="'+file+'" alt="Intro"><img loading="lazy" src="'+urlFor(repo,'assets/frost-boss.jpg')+'" alt="Final boss"></div>'
+  : '<picture>'+(gif?'<source media="(prefers-reduced-motion:no-preference)" srcset="assets/'+gif+'.gif">':'')+'<img loading="lazy" src="'+urlFor(repo,file)+'" alt=""></picture>';
+ return '<article><a href="'+gh+repo+'" data-open="'+projects.indexOf(p)+'" aria-label="Preview '+title+'">'+cover+'<div class="copy"><small>'+stack+'</small><h3>'+title+'<span>→</span></h3><p>'+desc+'</p></div></a></article>'
  }).join('');
  el('empty').hidden=!!list.length
 }
@@ -147,7 +158,9 @@ function showSlide(n){
  slide=(n+photos.length)%photos.length;
  el('shot').alt=title+' · '+photos[slide].split('/').pop().split('.')[0].replaceAll('_',' ');
  el('shot').src=urlFor(projects[selected][1],photos[slide]);
- el('pager').textContent=(slide+1)+' / '+photos.length;
+ const label=selected===10?['Intro','Final boss','Level 5 boss','Ice stage','Menu'][slide]:'';
+ if(label)el('shot').alt=title+' · '+label;
+ el('pager').textContent=(label?label+' · ':'')+(slide+1)+' / '+photos.length;
 }
 function preview(id){
  selected=id;const [category,repo,title,stack]=projects[id];
@@ -167,7 +180,7 @@ document.addEventListener('keydown',e=>{
  if(el('preview').open){
   if(e.key==='ArrowLeft')showSlide(slide-1);
   if(e.key==='ArrowRight')showSlide(slide+1)
- }else if(e.key==='/'&&!e.ctrlKey&&!e.metaKey&&e.target!==el('search')){
+ }else if(e.key==='/'&&!e.ctrlKey&&!e.metaKey&&e.target.tagName!=='INPUT'){
   e.preventDefault();el('search').focus()
  }
 });
@@ -182,10 +195,10 @@ function play(path=['Vault'],cost=0){
  el('moves').replaceChildren();
  if(!over)for(const [to,m] of Object.entries(roads[at]))button('moves',to+' +'+m+' min',()=>play([...path,to],cost+m));
  if(path.length>1)button('moves','Reset',()=>play());
- if(at==='Exit'&&cost<=5)button('moves','Launch escape rocket ↑',()=>{location.hash='launch';startLaunch()});
+ if(at==='Exit'&&cost<=5)button('moves','Ask Leo about the route →',()=>{location.hash='launch';askLeo('Why does the five-minute route work?')});
 }
 play();
-let code='';document.addEventListener('keydown',e=>{if(e.target===el('search')||el('preview').open)return;if(e.key.length===1&&!e.ctrlKey&&!e.metaKey)code=(code+e.key.toUpperCase()).slice(-4);if(code==='ARIA'){code='';choose('Games');location.hash='projects';el('count').textContent='✦ ARIA UNLOCKED · THE LIVING VAULT';el('cards').prepend(el('cards').children[2])}});
+let code='';document.addEventListener('keydown',e=>{if(e.target.tagName==='INPUT'||el('preview').open)return;if(e.key.length===1&&!e.ctrlKey&&!e.metaKey)code=(code+e.key.toUpperCase()).slice(-4);if(code==='ARIA'){code='';choose('Games');location.hash='projects';el('count').textContent='✦ ARIA UNLOCKED · THE LIVING VAULT';el('cards').prepend(el('cards').children[2])}});
 </script>
 <script src="launch.js"></script>
 <script src="orbit.js"></script>

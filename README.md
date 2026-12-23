@@ -7,7 +7,7 @@ I’m **Taham Rahim**. I build C++ games that let you play through algorithms, w
 ## 01　The getaway
 
 <table><tr>
-<td width="54%"><a href="https://github.com/tahamrahim0-gif/Vault-Heist-Escape-Network"><picture>  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/tahamrahim0-gif/Vault-Heist-Escape-Network/main/docs/screenshots/03_decision.jpg">  <img width="100%" alt="Vault Heist mission briefing, route decision and result" src="./assets/heist.gif"></picture></a></td>
+<td width="54%"><a href="https://github.com/tahamrahim0-gif/Vault-Heist-Escape-Network"><img width="100%" alt="Vault Heist title screen" src="./assets/escape-menu.jpg"></a></td>
 <td valign="middle"><sub>C++17　/　SFML</sub><br><strong><a href="https://github.com/tahamrahim0-gif/Vault-Heist-Escape-Network">Vault Heist · The Escape Network</a></strong><p>The vault is open. Every street costs time. Which district should you visit next? Across ten missions, you choose routes, connect districts and work out how many cars can escape. The game shows how each move changes the algorithm’s state.</p></td>
 </tr></table>
 
@@ -69,7 +69,11 @@ The vault alarm just went off. Each road works in both directions. The numbers s
 <td valign="middle"><sub>NESCON 26  /  C++17 · raylib</sub><br><strong><a href="https://github.com/tahamrahim0-gif/NESCON-26-The-Warriors-Path">The Warrior’s Path →</a></strong><p>Reveal the village map and switch between four swords as you fight your way to the Stone Golem.</p></td>
 </tr>
 <tr>
-<td width="43%"><a href="https://github.com/tahamrahim0-gif/CampusTrade-FAST-Marketplace"><img width="100%" alt="Student listings on CampusTrade" src="https://raw.githubusercontent.com/tahamrahim0-gif/CampusTrade-FAST-Marketplace/main/docs/screenshots/browse.png"></a></td>
+<td width="43%"><a href="https://github.com/tahamrahim0-gif/Frostbound-SFML"><img width="49%" alt="Frostbound intro" src="./assets/frost-intro.jpg"> <img width="49%" alt="Level 10 boss" src="./assets/frost-boss.jpg"></a></td>
+<td valign="middle"><sub>GAME  /  C++ · SFML</sub><br><strong><a href="https://github.com/tahamrahim0-gif/Frostbound-SFML">Frostbound →</a></strong><p>Freeze enemies and roll them into snowballs. Play solo or share a keyboard to take on the bosses in stages 5 and 10.</p></td>
+</tr>
+<tr>
+<td width="43%"><a href="https://github.com/tahamrahim0-gif/CampusTrade-FAST-Marketplace"><img width="100%" alt="CampusTrade buyer dashboard" src="./assets/campus-home.png"></a></td>
 <td valign="middle"><sub>TEAM PROJECT  /  Django · PostgreSQL</sub><br><strong><a href="https://github.com/tahamrahim0-gif/CampusTrade-FAST-Marketplace">CampusTrade →</a></strong><p>FAST students can message sellers and arrange handovers. A simulated escrow wallet holds demo funds during disputes.</p></td>
 </tr>
 <tr>
@@ -77,7 +81,7 @@ The vault alarm just went off. Each road works in both directions. The numbers s
 <td valign="middle"><sub>AI  /  FastAPI · Gemini</sub><br><strong><a href="https://github.com/tahamrahim0-gif/Orbit-Ask">Orbit Ask →</a></strong><p>Try sample prompts offline or stream live responses from Gemini in a space-themed interface.</p></td>
 </tr>
 <tr>
-<td width="43%"><a href="https://github.com/tahamrahim0-gif/Vault-Heist-ARIA"><img width="100%" src="https://raw.githubusercontent.com/tahamrahim0-gif/Vault-Heist-ARIA/main/docs/screenshots/gx_map.jpg" alt="The Living Vault galaxy map"></a></td>
+<td width="43%"><a href="https://github.com/tahamrahim0-gif/Vault-Heist-ARIA"><img width="100%" src="./assets/aria-tree.jpg" alt="The Living Vault level 16 tree challenge"></a></td>
 <td valign="middle"><sub>GAME  /  C++17 · SFML</sub><br><strong><a href="https://github.com/tahamrahim0-gif/Vault-Heist-ARIA">Vault Heist · The Living Vault →</a></strong><p>Repair AVL trees and rebuild heaps with ARIA’s guidance in the first 20 missions of the Vault Heist series.</p></td>
 </tr>
 </table>
@@ -110,10 +114,10 @@ Type **ARIA** on the [portfolio](https://tahamrahim0-gif.github.io/tahamrahim0-g
 
 </details>
 
-## 04　Flight deck
+## 04　Ask Leo
 
-<a href="https://tahamrahim0-gif.github.io/tahamrahim0-gif/#launch"><picture>  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/ascii-launch-still.svg">  <img width="100%" alt="ASCII rocket TR-01 counts down and flies into orbit. Open the interactive launch sequence." src="./assets/ascii-launch.svg"></picture></a>
+<table><tr><td width="32%"><a href="https://tahamrahim0-gif.github.io/tahamrahim0-gif/#launch"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/leo-still.svg"><img width="100%" src="./assets/leo.svg" alt="Leo, the ASCII portfolio guide"></picture></a></td><td><strong>Which game teaches you how to find the shortest path?</strong><p>Ask Leo about my projects, see the screenshots or get a hint for the five-minute escape.</p><a href="https://tahamrahim0-gif.github.io/tahamrahim0-gif/#launch"><b>Chat with Leo →</b></a></td></tr></table>
 
-<p align="center"><b><a href="https://tahamrahim0-gif.github.io/tahamrahim0-gif/#launch">Launch TR-01</a>　 /　 <a href="https://tahamrahim0-gif.github.io/tahamrahim0-gif/#radio">Orbital Radio</a>　 /　 <a href="https://open.spotify.com/playlist/0HzUoaXUOstEyMg3uyMFxD">Spotify</a></b></p>
+<p align="center"><b><a href="https://tahamrahim0-gif.github.io/tahamrahim0-gif/#launch">Ask Leo</a>　 /　 <a href="https://tahamrahim0-gif.github.io/tahamrahim0-gif/#radio">Orbital Radio</a>　 /　 <a href="https://open.spotify.com/playlist/0HzUoaXUOstEyMg3uyMFxD">Spotify</a></b></p>
 
 Have an idea for a game or a question about the code? [Leave a public note](https://github.com/tahamrahim0-gif/tahamrahim0-gif/issues/new) or open an issue in the project’s repository.

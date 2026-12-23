@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 266">
+<style>
+text{font:bold 17px monospace;text-anchor:middle;white-space:pre;fill:#ffdda1}
+.suit text,.stars{fill:#8bd9ff}
+#head{animation:bob 4s ease-in-out infinite}
+#eyes{transform-origin:160px 108px;animation:blink 4.3s infinite}
+#talk:target #mouth{transform-origin:160px 136px;animation:speak .23s infinite alternate}
+#talk:target .radio{animation:sing .33s infinite alternate}
+@keyframes bob{50%{transform:translateY(-4px)}}
+@keyframes blink{0%,44%,49%,100%{transform:scaleY(1)}46%,47%{transform:scaleY(.08)}}
+@keyframes speak{from{transform:scaleY(.12)}to{transform:scaleY(1.25)}}
+@keyframes sing{from{opacity:.1}to{opacity:1}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g id="talk" xml:space="preserve">
+<text x="48" y="67" class="stars">+</text><text x="265" y="40">*</text><text x="36" y="173">.</text><text x="290" y="193" class="stars">+</text>
+<g class="suit">
+<text x="160" y="175">  .---\     /---.  </text>
+<text x="160" y="190"> /  \  '---'  /  \ </text>
+<text x="160" y="205">/    '-.   .-'    \</text>
+<text x="160" y="220">/  |   : \ / :   |  \</text>
+<text x="160" y="235">/   |   !  V  !   |   \</text>
+<text x="160" y="250">'---+-------------+---'</text>
+</g>
+<g id="head">
+<text x="160" y="25">   _/\_  __ </text>
+<text x="160" y="40"> .-'/####\/##&gt; </text>
+<text x="160" y="55"> /#############\ </text>
+<text x="160" y="70">/##/|###/\###\##\</text>
+<text x="160" y="85">|#/ '--'  '--' \#|</text>
+<text x="160" y="100">[| |   __     __   | |]</text>
+<text x="160" y="115">[| |               | |]</text>
+<text id="eyes" x="160" y="115">(@)    (@)</text>
+<text x="160" y="130">[| \  ''   ^   ''  / |]</text>
+<text x="160" y="145">    \           /    </text>
+<text id="mouth" x="160" y="145">\___/</text>
+<text x="160" y="160">     '---------'     </text>
+<g class="suit"><text x="55" y="116">|||</text><text x="265" y="116">|||</text>
+<text class="radio" x="22" y="115">((</text><text class="radio" x="298" y="115">))</text></g>
+</g></g></svg>
