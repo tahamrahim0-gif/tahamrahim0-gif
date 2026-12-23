@@ -10,7 +10,7 @@ const askLeo=(()=>{
   el('listen').textContent='Read aloud';clearTimeout(timer);idle()
  }
  function idle(){
-  booth.classList.remove('activeVoice');face.src=reduced.matches?'assets/leo-still.svg':'assets/leo.svg';
+  booth.classList.remove('activeVoice');face.src=reduced.matches?'assets/leo-cat-still.svg':'assets/leo-cat.svg';
   el('status').textContent='ONLINE'
  }
  reduced.addEventListener('change',idle);idle();
@@ -26,7 +26,7 @@ const askLeo=(()=>{
   }else last=-1;
   tone(425);clearTimeout(timer);
   if(!reduced.matches){
-   booth.classList.add('activeVoice');face.src='assets/leo.svg#talk';el('status').textContent='ANSWERING';
+   booth.classList.add('activeVoice');face.src='assets/leo-cat.svg#talk';el('status').textContent='ANSWERING';
    timer=setTimeout(idle,Math.min(6500,1200+text.length*24))
   }
  }
@@ -136,7 +136,7 @@ const askLeo=(()=>{
   const local=synth.getVoices().find(v=>v.localService&&v.lang.startsWith('en'));
   if(local)speech.voice=local;
   speech.onend=speech.onerror=()=>{speech=null;stopVoice()};
-  if(!reduced.matches){face.src='assets/leo.svg#talk';booth.classList.add('activeVoice')}
+  if(!reduced.matches){face.src='assets/leo-cat.svg#talk';booth.classList.add('activeVoice')}
   el('status').textContent='SPEAKING';el('listen').textContent='Stop reading';synth.speak(speech)
  };
  const portrait=document.querySelector('.portrait');

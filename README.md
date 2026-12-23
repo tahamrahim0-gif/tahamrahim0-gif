@@ -2,7 +2,7 @@
 
 <p align="center"><b><a href="https://tahamrahim0-gif.github.io/tahamrahim0-gif/">Portfolio</a>　 /　 <a href="https://tahamrahim0-gif.github.io/tahamrahim0-gif/#mission">Play a mission</a>　 /　 <a href="https://github.com/tahamrahim0-gif?tab=repositories">Repositories</a>　 /　 <a href="https://github.com/tahamrahim0-gif/tahamrahim0-gif/issues/new">Contact</a></b></p>
 
-<table><tr><td width="21%"><a href="https://tahamrahim0-gif.github.io/tahamrahim0-gif/"><img width="100%" src="assets/taham.jpg" alt="Taham’s gold and obsidian astronaut emblem"></a></td><td>
+<table><tr><td width="21%"><a href="https://tahamrahim0-gif.github.io/tahamrahim0-gif/"><img width="100%" src="assets/leo-avatar.jpg" alt="Leo, a midnight cat framed by a golden orbit"></a></td><td>
 
 ### Taham Rahim
 
@@ -98,6 +98,12 @@ The vault alarm just went off. Each road works in both directions. The numbers s
 </tr>
 </table>
 
+### Take a tour with Leo
+
+[Play through algorithms](https://tahamrahim0-gif.github.io/tahamrahim0-gif/?tour=games#projects)　·　[Apps for daily life](https://tahamrahim0-gif.github.io/tahamrahim0-gif/?tour=apps#projects)　·　[AI and automation](https://tahamrahim0-gif.github.io/tahamrahim0-gif/?tour=ai#projects)
+
+Open a project to save it on your device or share its gallery.
+
 ### All 13 projects
 
 | Repository | Built with | Explore |
@@ -140,7 +146,7 @@ Type **ARIA** on the [portfolio](https://tahamrahim0-gif.github.io/tahamrahim0-g
 
 ## 04　Ask Leo
 
-<table><tr><td width="32%"><a href="https://tahamrahim0-gif.github.io/tahamrahim0-gif/#launch"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/leo-still.svg"><img width="100%" src="./assets/leo.svg" alt="Leo, the animated ASCII cat"></picture></a></td><td><strong>Which game teaches you how to find the shortest path?</strong><p>Ask Leo for a hint, hear the answer aloud or compare my projects. Switch on local AI for follow-up questions in your browser.</p><a href="https://tahamrahim0-gif.github.io/tahamrahim0-gif/#launch"><b>Chat with Leo →</b></a></td></tr></table>
+<table><tr><td width="32%"><a href="https://tahamrahim0-gif.github.io/tahamrahim0-gif/#launch"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/leo-cat-still.svg"><img width="100%" src="./assets/leo-cat.svg" alt="Leo, the animated ASCII cat"></picture></a></td><td><strong>Which game teaches you how to find the shortest path?</strong><p>Ask Leo for a hint, hear the answer aloud or compare my projects. Switch on local AI for follow-up questions in your browser.</p><a href="https://tahamrahim0-gif.github.io/tahamrahim0-gif/#launch"><b>Chat with Leo →</b></a></td></tr></table>
 
 <p align="center"><b><a href="https://tahamrahim0-gif.github.io/tahamrahim0-gif/#launch">Ask Leo</a>　 /　 <a href="https://tahamrahim0-gif.github.io/tahamrahim0-gif/#radio">Orbital Radio</a>　 /　 <a href="https://open.spotify.com/playlist/0HzUoaXUOstEyMg3uyMFxD">Spotify</a></b></p>
 

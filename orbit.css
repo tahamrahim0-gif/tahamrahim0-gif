@@ -205,3 +205,14 @@ section,footer{padding:30px 0}
 #choices{gap:6px;margin-top:12px}
 #choices button{font-size:13px;padding:7px 12px}
 .portrait:before,.portrait:after{inset:-2% -1%;opacity:.45}
+#tours{margin:18px 0 24px;display:flex;align-items:center;gap:10px;flex-wrap:wrap;border-block:1px solid var(--line);padding:15px 0}
+#tours small{margin-right:12px}
+#tours button,.extras button,#tourPanel button{padding:9px 14px;font-size:13px}
+#tours button:hover,#saveItem[aria-pressed=true]{border-color:var(--a);color:var(--a);background:#ffc86212}
+.extras{margin-bottom:16px}
+#shareFallback{width:100%;padding:8px}
+#tourPanel{background:linear-gradient(110deg,#112638,#10151e);border-left:2px solid var(--ice);padding:14px 18px;margin:0 0 16px}
+#tourPanel p{color:#e5efff;margin-top:5px}
+#tourPanel .actions{justify-content:space-between;margin-top:12px}
+#tourPanel button:disabled{opacity:.4;cursor:default}
+@media(max-width:760px){#tours{display:grid;gap:7px}#tours button{text-align:left}#tourPanel{padding:12px}#tourPanel button{padding:7px 9px}}
