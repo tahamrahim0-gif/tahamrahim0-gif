@@ -1,11 +1,9 @@
-<picture>
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="./assets/dawn.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/night.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/dawn-flight.svg">
-  <img width="100%" alt="Taham Rahim — C++ games, web apps and automation" src="./assets/night-flight.svg">
-</picture>
+<a href="https://tahamrahim0-gif.github.io/tahamrahim0-gif/"><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/orbital-arcade-still.svg">
+  <img width="100%" alt="Taham Rahim · Developer and game maker · Explore the four planets of Orbital Arcade" src="./assets/orbital-arcade.svg">
+</picture></a>
 
-<p align="center"><a href="https://tahamrahim0-gif.github.io/tahamrahim0-gif/"><b>🚀 Portfolio</b></a>　 ·　 <a href="https://tahamrahim0-gif.github.io/tahamrahim0-gif/#mission"><b>🎮 Play a mission</b></a>　 ·　 <a href="https://open.spotify.com/playlist/0HzUoaXUOstEyMg3uyMFxD"><b>♫ Spotify</b></a>　 ·　 <a href="https://github.com/tahamrahim0-gif/tahamrahim0-gif/issues/new"><b>✉ Public contact</b></a></p>
+<p align="center"><a href="https://tahamrahim0-gif.github.io/tahamrahim0-gif/"><b>Portfolio</b></a>　 ·　 <a href="https://tahamrahim0-gif.github.io/tahamrahim0-gif/#mission"><b>Play a mission</b></a>　 ·　 <a href="https://tahamrahim0-gif.github.io/tahamrahim0-gif/#launch"><b>ASCII launch</b></a>　 ·　 <a href="https://open.spotify.com/playlist/0HzUoaXUOstEyMg3uyMFxD"><b>♫ Spotify</b></a>　 ·　 <a href="https://github.com/tahamrahim0-gif/tahamrahim0-gif/issues/new"><b>✉ Public contact</b></a></p>
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/terminal-still.svg">
@@ -14,7 +12,7 @@
 
 **What if the shortest path was your getaway route?** That’s the idea behind Vault Heist. When I’m away from the game map, I build tools for finding films in Pakistan and trading textbooks on campus.
 
-## Select a project
+## Project library
 
 <table>
 <tr>
@@ -86,20 +84,20 @@ The vault alarm just went off. Each line takes the number of minutes shown, and 
 
 </details>
 
-## Mission control
+## Launch sequence
 
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/activity-still.svg">
-  <img width="100%" alt="GitHub public repository count, stars, commits, contributions, current and best streaks over the contribution year" src="./assets/activity.svg">
-</picture>
+<a href="https://tahamrahim0-gif.github.io/tahamrahim0-gif/#launch"><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/ascii-launch-still.svg">
+  <img width="100%" alt="ASCII rocket TR-01 counts down and flies into orbit. Open the interactive launch sequence." src="./assets/ascii-launch.svg">
+</picture></a>
 
-The **snake** follows active days. The **salvage drone** collects fuel above the calendar. [GitHub Actions](https://github.com/tahamrahim0-gif/tahamrahim0-gif/actions) refreshes the numbers twice daily. Activity includes all contributions GitHub counts, and streaks measure consecutive contribution days.
+[Launch TR-01 yourself](https://tahamrahim0-gif.github.io/tahamrahim0-gif/#launch) or solve the escape mission above to unlock the rocket from the getaway screen.
 
-### Campaign log · Level 05
+## Campaign log · Level 05
 
 <img width="100%" src="./assets/medals.svg" alt="Five project milestones, from Nexus Arcade to Orbital Arcade">
 
-**Current build** · [Orbital Arcade](https://tahamrahim0-gif.github.io/tahamrahim0-gif/) brings my 13 public projects together. [Follow the latest changes](https://github.com/tahamrahim0-gif/tahamrahim0-gif/commits/main/).
+**Current build** · [Orbital Arcade](https://tahamrahim0-gif.github.io/tahamrahim0-gif/) brings my 13 public projects together.
 
 | Level | Milestone | Evidence |
 | --- | --- | --- |
