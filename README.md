@@ -2,7 +2,19 @@
 
 <p align="center"><b><a href="https://tahamrahim0-gif.github.io/tahamrahim0-gif/">Portfolio</a>　 /　 <a href="https://tahamrahim0-gif.github.io/tahamrahim0-gif/#mission">Play a mission</a>　 /　 <a href="https://github.com/tahamrahim0-gif?tab=repositories">Repositories</a>　 /　 <a href="https://github.com/tahamrahim0-gif/tahamrahim0-gif/issues/new">Contact</a></b></p>
 
-I’m **Taham Rahim**. I build C++ games that let you play through algorithms, web apps for everyday life in Pakistan, and automations that handle the morning routine.
+<table><tr><td width="21%"><a href="https://tahamrahim0-gif.github.io/tahamrahim0-gif/"><img width="100%" src="assets/taham.jpg" alt="Taham’s gold and obsidian astronaut emblem"></a></td><td>
+
+### Taham Rahim
+
+I build C++ games that turn algorithms into decisions you can play through. I also build web apps for everyday life in Pakistan and automations for the morning routine.
+
+[**Ask Leo about my work →**](https://tahamrahim0-gif.github.io/tahamrahim0-gif/#launch) · [Browse all 13 projects](https://tahamrahim0-gif.github.io/tahamrahim0-gif/#projects)
+
+</td></tr></table>
+
+**Pick a question to explore with Leo**
+
+[How do the two Vault Heist games differ?](https://tahamrahim0-gif.github.io/tahamrahim0-gif/?ask=vault#launch)　·　[How does CampusTrade handle payments?](https://tahamrahim0-gif.github.io/tahamrahim0-gif/?ask=campus#launch)　·　[Which tools do I use?](https://tahamrahim0-gif.github.io/tahamrahim0-gif/?ask=tools#launch)
 
 ## 01　The getaway
 
@@ -86,11 +98,23 @@ The vault alarm just went off. Each road works in both directions. The numbers s
 </tr>
 </table>
 
-**Arcade**　 [Nexus Arcade](https://github.com/tahamrahim0-gif/Nexus-Arcade) · [Frostbound](https://github.com/tahamrahim0-gif/Frostbound-SFML) · [Salvo Fleet](https://github.com/tahamrahim0-gif/Salvo-Fleet)
+### All 13 projects
 
-**Automation**　 [Relay AI for Telegram](https://github.com/tahamrahim0-gif/Relay-AI-n8n) · [Daybreak Brief for Islamabad](https://github.com/tahamrahim0-gif/Daybreak-Brief)
-
-**Design & extensions**　 [Otaku X](https://github.com/tahamrahim0-gif/Otaku-X-Design) · [Tab Cat](https://github.com/tahamrahim0-gif/Tab-Cat)
+| Repository | Built with | Explore |
+|---|---|---|
+| [Daybreak Brief](https://github.com/tahamrahim0-gif/Daybreak-Brief) | n8n · Gemini | [Ask Leo ↗](https://tahamrahim0-gif.github.io/tahamrahim0-gif/?ask=Daybreak-Brief#launch) |
+| [Relay AI](https://github.com/tahamrahim0-gif/Relay-AI-n8n) | n8n · Telegram | [Ask Leo ↗](https://tahamrahim0-gif.github.io/tahamrahim0-gif/?ask=Relay-AI-n8n#launch) |
+| [Otaku X](https://github.com/tahamrahim0-gif/Otaku-X-Design) | Figma | [Ask Leo ↗](https://tahamrahim0-gif.github.io/tahamrahim0-gif/?ask=Otaku-X-Design#launch) |
+| [Frostbound](https://github.com/tahamrahim0-gif/Frostbound-SFML) | C++ · SFML | [Ask Leo ↗](https://tahamrahim0-gif.github.io/tahamrahim0-gif/?ask=Frostbound-SFML#launch) |
+| [The Warrior’s Path](https://github.com/tahamrahim0-gif/NESCON-26-The-Warriors-Path) | C++ · raylib · NESCON 26 | [Ask Leo ↗](https://tahamrahim0-gif.github.io/tahamrahim0-gif/?ask=NESCON-26-The-Warriors-Path#launch) |
+| [Nexus Arcade](https://github.com/tahamrahim0-gif/Nexus-Arcade) | C++ · SFML | [Ask Leo ↗](https://tahamrahim0-gif.github.io/tahamrahim0-gif/?ask=Nexus-Arcade#launch) |
+| [Salvo Fleet](https://github.com/tahamrahim0-gif/Salvo-Fleet) | C++ · Terminal | [Ask Leo ↗](https://tahamrahim0-gif.github.io/tahamrahim0-gif/?ask=Salvo-Fleet#launch) |
+| [Vault Heist · The Living Vault](https://github.com/tahamrahim0-gif/Vault-Heist-ARIA) | C++ · SFML | [Ask Leo ↗](https://tahamrahim0-gif.github.io/tahamrahim0-gif/?ask=Vault-Heist-ARIA#launch) |
+| [Vault Heist · Escape Network](https://github.com/tahamrahim0-gif/Vault-Heist-Escape-Network) | C++ · SFML | [Ask Leo ↗](https://tahamrahim0-gif.github.io/tahamrahim0-gif/?ask=Vault-Heist-Escape-Network#launch) |
+| [CampusTrade](https://github.com/tahamrahim0-gif/CampusTrade-FAST-Marketplace) | Django · PostgreSQL | [Ask Leo ↗](https://tahamrahim0-gif.github.io/tahamrahim0-gif/?ask=CampusTrade-FAST-Marketplace#launch) |
+| [Matinee Pakistan](https://github.com/tahamrahim0-gif/Matinee-Pakistan) | Node.js · SQLite | [Ask Leo ↗](https://tahamrahim0-gif.github.io/tahamrahim0-gif/?ask=Matinee-Pakistan#launch) |
+| [Orbit Ask](https://github.com/tahamrahim0-gif/Orbit-Ask) | FastAPI · Gemini | [Ask Leo ↗](https://tahamrahim0-gif.github.io/tahamrahim0-gif/?ask=Orbit-Ask#launch) |
+| [Tab Cat](https://github.com/tahamrahim0-gif/Tab-Cat) | Chrome extension | [Ask Leo ↗](https://tahamrahim0-gif.github.io/tahamrahim0-gif/?ask=Tab-Cat#launch) |
 
 <details>
 <summary>Tools, milestones and a hidden keyboard shortcut</summary>
@@ -116,7 +140,7 @@ Type **ARIA** on the [portfolio](https://tahamrahim0-gif.github.io/tahamrahim0-g
 
 ## 04　Ask Leo
 
-<table><tr><td width="32%"><a href="https://tahamrahim0-gif.github.io/tahamrahim0-gif/#launch"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/leo-still.svg"><img width="100%" src="./assets/leo.svg" alt="Leo, the ASCII portfolio guide"></picture></a></td><td><strong>Which game teaches you how to find the shortest path?</strong><p>Ask Leo about my projects, see the screenshots or get a hint for the five-minute escape.</p><a href="https://tahamrahim0-gif.github.io/tahamrahim0-gif/#launch"><b>Chat with Leo →</b></a></td></tr></table>
+<table><tr><td width="32%"><a href="https://tahamrahim0-gif.github.io/tahamrahim0-gif/#launch"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/leo-still.svg"><img width="100%" src="./assets/leo.svg" alt="Leo, the animated ASCII cat"></picture></a></td><td><strong>Which game teaches you how to find the shortest path?</strong><p>Ask Leo for a hint, hear the answer aloud or compare my projects. Switch on local AI for follow-up questions in your browser.</p><a href="https://tahamrahim0-gif.github.io/tahamrahim0-gif/#launch"><b>Chat with Leo →</b></a></td></tr></table>
 
 <p align="center"><b><a href="https://tahamrahim0-gif.github.io/tahamrahim0-gif/#launch">Ask Leo</a>　 /　 <a href="https://tahamrahim0-gif.github.io/tahamrahim0-gif/#radio">Orbital Radio</a>　 /　 <a href="https://open.spotify.com/playlist/0HzUoaXUOstEyMg3uyMFxD">Spotify</a></b></p>
 
