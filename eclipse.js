@@ -4,6 +4,16 @@ const c=el('eclipse'),g=c.getContext('2d'),motion=el('motion');
 const {PI,sin,cos,min,max,random}=Math, tau=PI*2;
 let w,h,dpr,r,t=0,roll=-12,tilt=.155,drag,frame,previous,visible=false,warp=0;
 const paused=()=>motion.title.startsWith('Play');
+let zoom=1,target=1;
+function changeZoom(value){
+ target=min(2.5,max(.6,Math.round(value*10)/10));
+ el('scale').textContent=target.toFixed(1)+'×';
+ el('in').disabled=target>=2.5;el('out').disabled=target<=.6;
+ if(paused()){zoom=target;paint()}
+}
+el('out').onclick=()=>changeZoom(target-.2);
+el('in').onclick=()=>changeZoom(target+.2);
+el('scale').onclick=()=>changeZoom(1);
 const stars=Array.from({length:810},()=>[random()-.5,random()-.5,random()**4,random()*tau]);
 const streams=Array.from({length:1350},(_,i)=>{
  const radius=1.16+random()**1.35*2.86;
@@ -46,19 +56,26 @@ function disk(front){
 function paint(){
  if(!w||c.hidden)return;
  g.setTransform(dpr,0,0,dpr,0,0);g.clearRect(0,0,w,h);
- g.translate(w/2,h*.49);
+ const travel=paused()?0:min(1,max(0,scrollY/(h+el('top').offsetHeight)));
+ const push=travel*travel;
+ g.translate(w/2,h*(.49+.32*travel));
  haze(0,0,w*.54,h*.7,[[0,'#412a19'],[.54,'#21191a'],[1,'#06080d00']]);
  for(const [x,y,size,phase] of stars){
-  const k=1+warp*size;
+  const k=1+(warp+push*1.7)*size;
   g.globalAlpha=.46+.29*sin(t*1.1+phase)+size*.23;
   g.fillStyle=phase<2?'#90cbff':'#fff1da';
   const px=x*w*k,py=y*h*k,d=.65+size*1.5;
+  if(push>.02&&size>.52){
+   const trail=.18*push*size;
+   g.beginPath();g.moveTo(px*(1-trail),py*(1-trail));g.lineTo(px,py);
+   g.lineWidth=.75;g.strokeStyle=g.fillStyle;g.stroke()
+  }
   g.fillRect(px,py,d,d);
   if(size>.965){g.fillRect(px-3,py+.65,8,.65);g.fillRect(px+.65,py-3,.65,8)}
  }
  g.globalAlpha=1;
- const scale=r*(1+warp**3*5)*(1+.009*sin(t*1.4));
- g.scale(scale,scale);g.rotate(roll*PI/180);
+ const scale=r*zoom*(1+push*2.3)*(1+warp**3*5)*(1+.009*sin(t*1.4));
+ g.scale(scale,scale);g.rotate(roll*PI/180+push*.43);
  haze(0,0,4.6,.6+tilt*2,[[0,'#ffb04a'],[.5,'#bf6c285e'],[1,'#e1872c00']]);
  disk(false);
  haze(0,0,2,2,[[0,'#ffbe62'],[.49,'#fff1bc'],[.53,'#ffa538e0'],[.63,'#e7924155'],[1,'#f5942300']]);
@@ -83,12 +100,14 @@ function paint(){
 }
 function tick(now){
  if(now-previous>=32){
+  zoom=Math.abs(target-zoom)<.001?target:zoom+(target-zoom)*.22;
   t+=min(.07,(now-previous)/1000)*(1+warp*8);previous=now;paint()
  }
  frame=requestAnimationFrame(tick)
 }
 function sync(){
  cancelAnimationFrame(frame);
+ if(paused()){zoom=target;paint()}
  if(visible&&!document.hidden&&!c.hidden&&!paused()){
   previous=performance.now();frame=requestAnimationFrame(tick)
  }
@@ -114,6 +133,7 @@ c.onpointermove=e=>{
 };
 c.onlostpointercapture=()=>drag=null;
 c.onkeydown=e=>{
+ if(['+','=','-','0'].includes(e.key)){if(!e.ctrlKey&&!e.metaKey)changeZoom(e.key==='0'?1:target+(e.key==='-'?-.2:.2));return}
  if(e.key==='Enter')el('warp').click();
  if(!e.key.startsWith('Arrow'))return;
  e.preventDefault();rotate(roll+({ArrowLeft:-3,ArrowRight:3}[e.key]||0),tilt+({ArrowUp:-.03,ArrowDown:.03}[e.key]||0))
