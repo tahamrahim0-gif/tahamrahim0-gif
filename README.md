@@ -86,6 +86,11 @@ The vault alarm just went off. Each road works in both directions. The numbers s
 <details>
 <summary>Reveal the escape route</summary>
 
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/route-still.svg">
+  <img width="100%" alt="The fastest route goes from the vault to B, crosses to A, then reaches the exit." src="./assets/route.svg">
+</picture>
+
 **Vault → B → A → Exit** takes **2 + 1 + 2 = 5 minutes**. Going straight through A takes six. The shortcut between B and A saves that last minute.
 
 [Explore the full ten-mission game](https://github.com/tahamrahim0-gif/Vault-Heist-Escape-Network)

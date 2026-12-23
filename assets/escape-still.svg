@@ -3,6 +3,7 @@
  <pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M0 25V0H25" fill="none" stroke="#36335e"/></pattern>
  <linearGradient id="sky"><stop stop-color="#101230"/><stop offset=".5" stop-color="#25184b"/><stop offset="1" stop-color="#101230"/></linearGradient>
 </defs>
+<style>text{font:700 26px monospace;text-anchor:middle;fill:#fff9de}</style>
 <rect width="900" height="250" rx="14" fill="url(#sky)"/>
 <rect width="900" height="250" rx="14" fill="url(#grid)"/>
 <g stroke="#9884fb" stroke-width="5" fill="none">
