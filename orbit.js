@@ -119,6 +119,7 @@ function visit(id){
  choose(names[id]);location.hash='projects';el('projects').scrollIntoView();tone(620)
 }
 function resize(){
+ if(!host.clientWidth)return;
  const bounds=canvas.getBoundingClientRect(),area=host.getBoundingClientRect();
  width=bounds.width;height=bounds.height;ox=area.left-bounds.left;oy=area.top-bounds.top;
  w=area.width;h=area.height;dpr=min(devicePixelRatio||1,1.55);
@@ -183,6 +184,7 @@ function planet(i,x,y,r){
  ctx.restore()
 }
 function render(){
+ if(!width||el("flight").hidden)return;
  ctx.setTransform(dpr,0,0,dpr,0,0);ctx.drawImage(backdrop,0,0,width,height);
  for(const [x,y,r] of stars){
   ctx.globalAlpha=.5+.4*sin(x+time*1.8);ctx.fillStyle='#dfedff';
@@ -228,8 +230,8 @@ function tick(now){
 }
 function sync(){
  cancelAnimationFrame(frame);
- if(visible&&!paused&&!document.hidden){prev=performance.now();frame=requestAnimationFrame(tick)}
- el('motion').textContent=paused?'▷':'Ⅱ';
+ if(visible&&!paused&&!document.hidden&&!el("flight").hidden){prev=performance.now();frame=requestAnimationFrame(tick)}
+ el('motion').textContent=paused?'▷':'II';
  el('motion').title=paused?'Play space animation':'Pause space animation';
  el('motion').setAttribute('aria-label',el('motion').title)
 }
@@ -239,6 +241,6 @@ el('motion').onclick=()=>{
 reduced.addEventListener('change',()=>{paused=reduced.matches;positions=destinations();transition=null;render();sync()});
 document.addEventListener('visibilitychange',sync);
 new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;sync()}).observe(canvas);
-new ResizeObserver(resize).observe(host);
+new ResizeObserver(()=>{resize();sync()}).observe(host);
 updateLabels();resize();sync();
 })();

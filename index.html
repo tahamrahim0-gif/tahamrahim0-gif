@@ -2,53 +2,41 @@
 <html lang="en">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#0a0a21">
+<meta name="theme-color" content="#06080d">
 <title>Taham Rahim · Orbital Arcade</title>
 <meta name="description" content="Play a graph puzzle and browse Taham Rahim’s C++ games, web apps, automation and design projects.">
-<style>
-*{box-sizing:border-box}html{color-scheme:dark;scroll-behavior:smooth}body{margin:0;background:#090a1d radial-gradient(ellipse at 80% 10%,#291c50,transparent 42%) fixed;color:#f3f1ff;font:16px/1.55 system-ui,sans-serif;--a:#7df8de;--b:#c7bbef;--line:#393356}
-main,header,footer{width:min(1120px,92%);margin:auto}
-header,nav,.row,footer,.actions{display:flex;align-items:center;gap:16px;flex-wrap:wrap}header,footer,.row{justify-content:space-between}header,footer{padding:24px 0}
-a{color:inherit;text-decoration:none}a:hover{color:var(--a)}nav{font-size:.94rem}strong,small,button,.chip,.label{font:700 14px/1.4 ui-monospace,monospace;letter-spacing:.04em}
-strong,.label,small{color:var(--a)}strong{letter-spacing:.12em}strong i{color:#ffb985;font-style:normal}button,.chip{padding:10px 16px;border-radius:24px;border:1px solid var(--line);color:#ebe8ff;background:#17152e;cursor:pointer}
-button:hover,.chip:hover,article:hover{border-color:var(--a)}button[aria-pressed=true],.primary{background:var(--a);color:#10132d}.primary:hover{background:white;color:#10132d}
-h1,h2,h3,p{margin:0}h1{font-size:clamp(30px,4vw,55px);line-height:1.1;letter-spacing:-.045em;max-width:680px}h2{font-size:clamp(26px,3vw,38px);letter-spacing:-.035em}p,footer{color:#c6c1df}
-.hero,img{width:100%;display:block}.hero img{border:1px solid var(--line);border-radius:20px}
-.intro{padding:34px 0 50px;display:grid;grid-template-columns:1.4fr 1fr;gap:30px;align-items:center}.intro p{margin-bottom:20px}
-section{border-top:1px solid var(--line);padding:40px 0;scroll-margin-top:8px}
-#filters{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 24px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-article,.game{border-radius:18px;border:1px solid var(--line);overflow:hidden;background:#14132b}
-article a{display:block;height:100%}article img{aspect-ratio:1.7;object-fit:cover;object-position:top;background:#1f1f43}
-.copy{padding:19px}h3{margin:6px 0;font-size:21px;letter-spacing:-.03em}h3 span{float:right;color:var(--a)}
-.game{padding:clamp(16px,3vw,32px);margin-top:18px}.game img{max-width:840px;margin:15px auto}
-#route{color:#ffe4a5;margin:18px 0 0;font:700 17px/1.6 monospace}#moves{margin-top:12px;gap:8px}
-footer{border-top:1px solid var(--line)}
-:focus-visible{outline:3px solid #ffba86;outline-offset:3px}
-@media(max-width:920px){.cards{grid-template-columns:repeat(2,1fr)}.intro{grid-template-columns:1fr;gap:16px}}
-@media(max-width:600px){.cards{grid-template-columns:1fr}header{padding:15px 0;gap:10px}nav{font-size:14px;gap:14px}button,.chip{padding:9px 12px;font-size:13px}.hero img{border-radius:10px}.intro,section{padding:26px 0}.actions{gap:9px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-</style>
 <link rel="stylesheet" href="orbit.css">
 <header id="top">
  <a href="#top" class="brand"><svg width="42" height="42" viewBox="0 0 50 50" aria-hidden="true"><g transform="rotate(-32 25 25)" fill="none" stroke="currentColor" stroke-width="3"><circle cx="25" cy="25" r="15"/><ellipse cx="25" cy="25" rx="26" ry="7"/></g><path fill="currentColor" d="M40 0l2 6 6 2-6 2-2 6-2-6-6-2 6-2Z"/></svg>Orbital Arcade</a>
- <nav><a href="#projects">Projects</a><a href="#mission">Play</a><a href="#launch">Launch</a><a href="#radio">Music</a></nav>
+ <nav><a href="#projects">Projects</a><a href="#mission">Play</a><a href="#launch">Launch</a><a href="#skills">Tools</a><a href="#radio">Music</a></nav>
  <a class="github chip" href="https://github.com/tahamrahim0-gif">GitHub →</a>
 </header>
 <main>
-<div id="flight">
- <canvas id="sky" aria-hidden="true"></canvas>
- <div id="bio">
-  <small><i></i> DEVELOPER &amp; GAME MAKER</small>
-  <h1>Taham <br>Rahim<span>.</span></h1>
-  <p>I turn algorithms into playable missions and build web apps for everyday life in Pakistan.</p>
-  <div class="actions"><a href="#projects" id="allProjects" class="chip primary">Explore projects <b>↓</b></a><a class="chip" href="#mission">▷ &nbsp;Play a mission</a></div>
+<div class="stage">
+ <div class="deck">
+  <div class="switch"><button id="hole" aria-pressed="true">Black hole</button><button id="map" aria-pressed="false">Planets</button></div>
+  <div class="actions"><button id="sound" aria-pressed="false">Sound off</button><button id="motion" aria-label="Pause space animation">II</button></div>
  </div>
+ <div class="viewport">
+  <canvas id="eclipse" tabindex="0" aria-label="Golden black hole. Drag or use arrow keys to tilt the rings. Press Enter for a random project."></canvas>
+  <div id="flight" hidden>
+   <canvas id="sky" aria-hidden="true"></canvas>
  <div id="system" role="group" aria-label="Interactive planets. Choose a planet to focus it. Open the central planet to see its projects.">
   <div id="worlds"></div>
   <div id="controls"><button id="prev" aria-label="Previous planet">←</button><div><small id="readout" aria-live="polite"></small><span>Drag to rotate · Select a planet</span></div><button id="next" aria-label="Next planet">→</button></div>
  </div>
- <button id="sound" aria-pressed="false">Sound off</button><button id="motion" aria-label="Pause space animation" title="Pause space animation">Ⅱ</button>
+  </div>
+  <div class="dial"><span id="angle">−12°</span> &nbsp; DRAG TO TILT</div>
+  <button id="warp">✦ &nbsp; Warp to a project</button>
+ </div>
+ <div id="bio">
+  <h1>Taham Rahim</h1>
+  <small>Game development &nbsp;/&nbsp; Web &nbsp;/&nbsp; Automation</small>
+  <p>I turn algorithms into playable missions and build web apps for everyday life in Pakistan.</p>
+  <div class="actions"><a href="#projects" id="allProjects" class="chip primary">Explore projects ↓</a><a class="chip" href="#mission">▷ &nbsp;Play a mission</a></div>
+ </div>
 </div>
+<div id="sectors" role="group" aria-label="Explore by category"></div>
 <section id="projects"><div class="row"><div><small>01 &nbsp; / &nbsp; EXPLORER</small><h2>Project library</h2></div><small id="count" aria-live="polite"></small></div>
 <div class="tools"><div id="filters" aria-label="Filter projects"></div>
 <div class="find"><input type="search" id="search" aria-label="Search projects or technologies" placeholder="Search projects   /"><button id="surprise">✦ Surprise me</button></div></div>
@@ -71,10 +59,11 @@ footer{border-top:1px solid var(--line)}
 <div class="consolebar"><span id="stage">ON THE PAD</span><span id="altitude">000 KM</span></div>
 </div>
 </section>
-<section id="skills"><small>04 &nbsp; / &nbsp; TOOLKIT</small><h2>Skills in orbit</h2><picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/skills-still.svg">
-  <img width="100%" alt="C++, SFML, Python, Django, JavaScript, Node.js, Figma, n8n, FastAPI and PostgreSQL" src="./assets/skills.svg">
-</picture></section>
+<section id="skills"><small>04 &nbsp; / &nbsp; TOOLKIT</small><h2>Tools behind the projects</h2>
+<div class="kit"><div><p>Pick a tool to explore what I built with it.</p><div id="languages" class="actions"></div></div>
+<a href="https://github.com/tahamrahim0-gif/Vault-Heist-Escape-Network"><picture>
+<source media="(prefers-reduced-motion: reduce)" srcset="assets/instrument-still.svg">
+<img alt="13 projects. Vault Heist passed 67 algorithm checks and three campaign playthroughs. Open the repository." src="assets/instrument.svg"></picture></a></div></section>
 <section id="radio"><small>05 &nbsp; / &nbsp; SOUNDTRACK</small><div class="row"><h2>Orbital radio</h2><a class="chip" href="https://open.spotify.com/playlist/0HzUoaXUOstEyMg3uyMFxD">Open in Spotify →</a></div>
 <iframe title="Taham’s Spotify playlist" style="margin-top:18px;border:0;border-radius:14px;width:100%" src="https://open.spotify.com/embed/playlist/0HzUoaXUOstEyMg3uyMFxD?theme=0" height="352" loading="lazy" allow="encrypted-media; fullscreen; picture-in-picture"></iframe></section>
 </main>
@@ -137,7 +126,7 @@ function choose(category){el('search').value='';select(category)}
 function select(category){
  filter=category;
  const q=el('search').value.trim().toLowerCase();
- const list=projects.filter(p=>(category==='All'||p[0]===category)&&p.slice(0,5).join(' ').toLowerCase().includes(q));
+ const list=projects.filter(p=>(category==='All'||p[0]===category)&&(p.slice(0,5).join(' ')+(p[1]==='Tab-Cat'?' JavaScript':'')+(['Orbit-Ask','CampusTrade-FAST-Marketplace'].includes(p[1])?' Python':'')).toLowerCase().includes(q));
  el('count').textContent=list.length+' / '+projects.length+' PROJECTS';
  for(const b of el('filters').children)b.setAttribute('aria-pressed',b.textContent===category);
  el('cards').innerHTML=list.map(p=>{
@@ -200,4 +189,5 @@ let code='';document.addEventListener('keydown',e=>{if(e.target===el('search')||
 </script>
 <script src="launch.js"></script>
 <script src="orbit.js"></script>
+<script src="eclipse.js"></script>
 </html>
