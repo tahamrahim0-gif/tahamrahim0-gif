@@ -6,7 +6,7 @@
 <title>Taham Rahim · Orbital Arcade</title>
 <meta name="description" content="Play a graph puzzle and browse Taham Rahim’s C++ games, web apps, automation and design projects.">
 <link rel="icon" href="assets/leo-avatar.jpg">
-<link rel="stylesheet" href="orbit.css?v=flight3">
+<link rel="stylesheet" href="orbit.css?v=solar4">
 <canvas id="depth" aria-hidden="true"></canvas>
 <div id="progress" aria-hidden="true"></div>
 <nav id="waypoints" aria-label="Jump to section"></nav>
@@ -66,10 +66,15 @@
 </div></div></div>
 </section>
 <section id="projects"><div class="row"><div><small>02 &nbsp; / &nbsp; EXPLORER</small><h2>Project library</h2></div><small id="count" aria-live="polite"></small></div>
-<div id="tours"><small>TOUR WITH LEO</small>
-<button data-tour="games">01　Play through algorithms</button>
-<button data-tour="apps">02　Apps for daily life</button>
-<button data-tour="ai">03　AI and automation</button></div>
+<div id="tours"><div class="row"><small>TOUR WITH LEO</small><span>Choose a planet or jump to a project</span></div>
+<div class="solar">
+<div class="world" style="--accent:#ffd08b"><button data-tour="games" aria-label="Start games tour"><img src="assets/tour-games-still.svg" width="420" height="360" alt=""></button>
+<details><summary>Play through algorithms</summary><div class="stops"></div></details></div>
+<div class="world" style="--accent:#8adfff"><button data-tour="apps" aria-label="Start web apps tour"><img src="assets/tour-apps-still.svg" width="420" height="360" alt=""></button>
+<details><summary>Apps for daily life</summary><div class="stops"></div></details></div>
+<div class="world" style="--accent:#c6a3ff"><button data-tour="ai" aria-label="Start AI and automation tour"><img src="assets/tour-ai-still.svg" width="420" height="360" alt=""></button>
+<details><summary>AI and automation</summary><div class="stops"></div></details></div>
+</div></div>
 <div class="tools"><div id="filters" aria-label="Filter projects"></div>
 <div class="find"><input type="search" id="search" aria-label="Search projects or technologies" placeholder="Search projects   /"><button id="surprise">✦ Surprise me</button></div></div>
 <div class="cards" id="cards"></div>
@@ -91,7 +96,17 @@
 <source media="(prefers-reduced-motion: reduce)" srcset="assets/instrument-still.svg">
 <img alt="13 projects. Vault Heist passed 67 algorithm checks and three campaign playthroughs. Open the repository." src="assets/instrument.svg"></picture></a></div></section>
 <section id="radio"><small>05 &nbsp; / &nbsp; SOUNDTRACK</small><div class="row"><h2>Orbital radio</h2><a class="chip" href="https://open.spotify.com/playlist/0HzUoaXUOstEyMg3uyMFxD">Open in Spotify →</a></div>
-<iframe title="Taham’s Spotify playlist" style="margin-top:18px;border:0;border-radius:14px;width:100%" src="https://open.spotify.com/embed/playlist/0HzUoaXUOstEyMg3uyMFxD?theme=0" height="352" loading="lazy" allow="encrypted-media; fullscreen; picture-in-picture"></iframe></section>
+<div id="turntable">
+<div id="record">
+<div class="vinyl" aria-hidden="true"></div>
+<div class="station"><strong>Taham’s playlist</strong><small id="signal" role="status">SPOTIFY PLAYLIST</small></div>
+<div class="frequency" aria-hidden="true"></div>
+<button id="listenRadio" aria-label="Go to Spotify player">▶︎</button>
+</div>
+<div class="row mix"><span id="timecode">Choose a track below</span>
+<div role="group" aria-label="Visualizer colors" id="colors"><button data-hue="0" aria-pressed="true">Solar</button><button data-hue="75" aria-pressed="false">Aurora</button><button data-hue="175" aria-pressed="false">Nebula</button></div></div>
+</div>
+<div id="player"><div id="spotifyMount"></div></div></section>
 </main>
 <footer id="contact"><span class="brand"><img class="avatar" src="assets/leo-avatar.jpg" alt="">Taham Rahim</span><nav><a href="https://github.com/tahamrahim0-gif/tahamrahim0-gif/issues/new">Send a public note →</a><a href="#top">Back to orbit ↑</a></nav></footer>
 <script>
@@ -238,5 +253,6 @@ let code='';document.addEventListener('keydown',e=>{if(e.target.tagName==='INPUT
 <script src="launch.js?v=cat2"></script>
 <script src="orbit.js"></script>
 <script src="eclipse.js?v=flight3"></script>
-<script src="journey.js"></script>
+<script src="journey.js?v=solar4"></script>
+<script src="solar.js"></script>
 </html>

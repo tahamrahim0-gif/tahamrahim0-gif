@@ -70,7 +70,7 @@ new MutationObserver(entries=>{
  trackCards()
 }).observe(el('cards'),{childList:true});
 trackCards();
-document.querySelectorAll('section h2,.console,.game,.kit,#tours,#radio iframe,#sectors').forEach(node=>reveal.observe(node));
+document.querySelectorAll('section h2,.console,.game,.kit,#tours,#turntable,#sectors').forEach(node=>reveal.observe(node));
 function sync(){
  enabled=!el('motion').title.startsWith('Play');
  root.classList.toggle('still',!enabled);
