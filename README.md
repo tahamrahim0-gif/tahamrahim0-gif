@@ -1,7 +1,4 @@
-<a href="https://tahamrahim0-gif.github.io/tahamrahim0-gif/"><picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/orbital-arcade-still.svg">
-  <img width="100%" alt="Taham Rahim · Developer and game maker · Explore the four planets of Orbital Arcade" src="./assets/orbital-arcade.svg">
-</picture></a>
+<a href="https://tahamrahim0-gif.github.io/tahamrahim0-gif/"><picture>  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/orbital-arcade-still.svg">  <img width="100%" alt="Taham Rahim · Developer and game maker · Explore the four planets of Orbital Arcade" src="./assets/orbital-arcade.svg"></picture></a>
 
 <p align="center"><a href="https://tahamrahim0-gif.github.io/tahamrahim0-gif/"><b>Portfolio</b></a>　 ·　 <a href="https://tahamrahim0-gif.github.io/tahamrahim0-gif/#mission"><b>Play a mission</b></a>　 ·　 <a href="https://tahamrahim0-gif.github.io/tahamrahim0-gif/#launch"><b>ASCII launch</b></a>　 ·　 <a href="https://open.spotify.com/playlist/0HzUoaXUOstEyMg3uyMFxD"><b>♫ Spotify</b></a>　 ·　 <a href="https://github.com/tahamrahim0-gif/tahamrahim0-gif/issues/new"><b>✉ Public contact</b></a></p>
 
@@ -86,10 +83,7 @@ The vault alarm just went off. Each line takes the number of minutes shown, and 
 
 ## Launch sequence
 
-<a href="https://tahamrahim0-gif.github.io/tahamrahim0-gif/#launch"><picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/ascii-launch-still.svg">
-  <img width="100%" alt="ASCII rocket TR-01 counts down and flies into orbit. Open the interactive launch sequence." src="./assets/ascii-launch.svg">
-</picture></a>
+<a href="https://tahamrahim0-gif.github.io/tahamrahim0-gif/#launch"><picture>  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/ascii-launch-still.svg">  <img width="100%" alt="ASCII rocket TR-01 counts down and flies into orbit. Open the interactive launch sequence." src="./assets/ascii-launch.svg"></picture></a>
 
 [Launch TR-01 yourself](https://tahamrahim0-gif.github.io/tahamrahim0-gif/#launch) or solve the escape mission above to unlock the rocket from the getaway screen.
 
